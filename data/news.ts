@@ -24,6 +24,128 @@ export type NewsPost = {
 // Sort reports by their event date; publication time is recorded separately.
 export const newsPosts: NewsPost[] = [
   alphaPost,
+  {
+    "slug": "alpha-generation-conference-2026",
+    "title": "Alpha Generation Conference Inspires Young Believers to Live for Christ in the Digital Age",
+    "date": "2026-03-07",
+    "publishedAt": "2026-12-01T06:45:00Z",
+    "author": "The Pentecost Children Ministry",
+    "location": "Lahore, Pakistan",
+    "reportFile": "",
+    "reportPages": 0,
+    "category": "Children's Ministry · Alpha Generation",
+    "excerpt": "The Church of Pentecost Lahore brought children, youth, parents and ministry leaders together for biblical teaching, creative activities, worship and prayer.",
+    "image": "/assets/images/news/alpha-generation-conference-2026/photo-03.jpg",
+    "imageAlt": "Young participants taking part in Alpha Generation Conference 2026 in Lahore",
+    "imageWidth": 1400,
+    "imageHeight": 934,
+    "paragraphs": [
+      "On Saturday, 7 March 2026, The Pentecost Children Ministry of The Church of Pentecost Lahore hosted Alpha Generation Conference 2026, bringing a timely message of Christian faith and digital responsibility to children and youth growing up with smartphones, social media and artificial intelligence.",
+      "Held under the wider theme “The Church Unleashed to Transform Society Through the Gospel and the Power of the Holy Spirit,” the conference focused on “Faith in the Digital Age.” Its purpose was to help a new generation build its identity on Christ and use digital technology with wisdom and purpose."
+    ],
+    "sections": [
+      {
+        "heading": "Faith and wisdom for a connected generation",
+        "paragraphs": [
+          "In the first main teaching session, Miss Mia Dean explored online identity, distraction, misinformation, social comparison and the importance of Scripture in everyday choices. Biblical examples helped participants connect Christian faith with decisions made both online and offline.",
+          "Children learned through puppet presentations, action songs, creative activities and workshops on digital safety, responsible online behavior and positive use of social media."
+        ]
+      },
+      {
+        "heading": "Transforming society through the Gospel",
+        "paragraphs": [
+          "A second teaching session emphasized the Gospel's power to transform lives and the work of the Holy Spirit. A panel discussion considered the potential of digital platforms for evangelism and positive social influence, while a youth presentation called “Christ Above the Algorithm” challenged young people to place Christ above online trends.",
+          "Parents, teachers and church leaders were encouraged to guide children through mentorship, healthy relationships and consistent biblical examples at home, in church and at school."
+        ]
+      },
+      {
+        "heading": "Prayer, commitment and fellowship",
+        "paragraphs": [
+          "The gathering included praise and worship, student-led prayer and an altar call. The pastoral team and Children Ministry teachers led a time of dedication and prayer for spiritual growth and empowerment by the Holy Spirit.",
+          "The conference concluded with thanksgiving, lunch and fellowship. The report describes enthusiastic participation by children and youth, expressing the ministry's vision for a generation that is spiritually grounded, digitally wise and ready to serve society through the Gospel."
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-01.jpg",
+        "alt": "Official Alpha Generation Conference 2026 poster",
+        "caption": "The official poster confirms the 7 March 2026 event date.",
+        "width": 1131,
+        "height": 1600
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-03.jpg",
+        "alt": "Children raising their hands during conference worship",
+        "caption": "Children participated enthusiastically in praise and worship.",
+        "width": 1400,
+        "height": 934
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-12.jpg",
+        "alt": "Children on stage at Alpha Generation Conference",
+        "caption": "Children took part in creative stage presentations.",
+        "width": 1400,
+        "height": 934
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-13.jpg",
+        "alt": "Conference teaching in the church hall",
+        "caption": "A teaching session on Gospel transformation.",
+        "width": 1400,
+        "height": 1050
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-08.jpg",
+        "alt": "Young participants with hands raised",
+        "caption": "Youth and children engaged in worship.",
+        "width": 1400,
+        "height": 934
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-09.jpg",
+        "alt": "Young participants gathered outside the church",
+        "caption": "Children gathered as part of the conference.",
+        "width": 1400,
+        "height": 954
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-10.jpg",
+        "alt": "Young boy praying at the conference",
+        "caption": "A moment of personal prayer.",
+        "width": 1400,
+        "height": 1050
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-11.jpg",
+        "alt": "Young girl praying at the conference",
+        "caption": "Children responded during prayer and reflection.",
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-15.jpg",
+        "alt": "Children displaying Alpha Generation conference badges",
+        "caption": "Participants with their conference identification badges.",
+        "width": 1400,
+        "height": 915
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-16.jpg",
+        "alt": "Registration desk for Alpha Generation Conference",
+        "caption": "The registration team welcomed young participants.",
+        "width": 1400,
+        "height": 898
+      },
+      {
+        "src": "/assets/images/news/alpha-generation-conference-2026/photo-18.jpg",
+        "alt": "Children participating enthusiastically in the conference",
+        "caption": "Group participation during the conference programme.",
+        "width": 1400,
+        "height": 933
+      }
+    ]
+  },
   vbsPost,
   {
     "slug": "youth-pensa-gospel-outreach-rally-lahore-august-2026",

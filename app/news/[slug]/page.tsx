@@ -49,7 +49,7 @@ export default async function NewsArticle({ params }: Props) {
             <span>{post.location}</span><span>By {post.author}</span>
           </div>
           <p className="news-article__intro">{post.excerpt}</p>
-          <a className="news-button news-report-download" href={post.reportFile} download>Download full report <span>PDF · {post.reportPages} pages ↓</span></a>
+          {post.reportFile ? <a className="news-button news-report-download" href={post.reportFile} download>Download full report <span>PDF · {post.reportPages} pages ↓</span></a> : null}
         </header>
         <img
           className="news-article__photo"
@@ -71,11 +71,11 @@ export default async function NewsArticle({ params }: Props) {
             <a href={photo.src} target="_blank" rel="noopener noreferrer" aria-label={`View full photograph: ${photo.alt}`}><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" /></a>
             <figcaption>{photo.caption}</figcaption>
           </figure>)}</div></section>
-          <aside className="news-article__source">
+          {post.reportFile ? <aside className="news-article__source">
             <h2>Read the complete report</h2>
             <p>Adapted from the {post.author} report. Download the original {post.reportPages}-page PDF for the complete photo story, reflections and prayer requests.</p>
             <a className="news-button news-report-download" href={post.reportFile} download>Download full report <span>PDF ↓</span></a>
-          </aside>
+          </aside> : null}
           <a className="news-text-link" href="/news">
             ← All news & stories
           </a>
