@@ -8,8 +8,15 @@ export const metadata: Metadata = {
 
 const entries = [
   {
-    href: "/sermons/loans-interest-mortgages",
+    href: "/sermons/did-jesus-say-i-am-god",
     date: "LATEST SERMON · BIBLICAL APOLOGETICS",
+    title: "Did Jesus Say, ‘I Am God’? | Truth or Misunderstanding?",
+    description: "Watch Rev. Dr. Jamil Nasir's Christmas teaching and read the complete English sermon exploring the eternal existence, divinity, incarnation and glory of Jesus Christ.",
+    action: "Watch video and read the full sermon",
+  },
+  {
+    href: "/sermons/loans-interest-mortgages",
+    date: "PREVIOUS SERMON · BIBLICAL APOLOGETICS",
     title: "Loans, Interest & Mortgages: Sin or Misunderstanding?",
     description: "Watch Rev. Dr. Jamil Nasir's teaching and read the complete English sermon on borrowing, lending, interest, pledges, mortgages and biblical justice.",
     action: "Watch video and read the full sermon",
@@ -44,7 +51,7 @@ export default function SermonsIndex() {
       <div className="library-head"><div><span className="eyebrow">FEATURED MESSAGE</span><h2>Latest sermon</h2></div><a href="/media">Explore church media ↗</a></div>
       {entries.map((entry, index) => <div key={entry.href}>
         {index === 1 && <div className="library-head" style={{marginTop:58}}><div><span className="eyebrow">SERMON ARCHIVE</span><h2>Previous sermons</h2></div></div>}
-        <a className="library-card" href={entry.href} style={{marginBottom:24}}><div className="library-photo"><img src={["https://img.youtube.com/vi/eE8AhLTpzNU/hqdefault.jpg","https://img.youtube.com/vi/mi5PW8ZSpCs/hqdefault.jpg","https://img.youtube.com/vi/HjFP4sLrPRI/hqdefault.jpg","https://img.youtube.com/vi/vmPzSqo8N38/hqdefault.jpg"][index]} alt={entry.title + " sermon video thumbnail"} loading="lazy" /></div><div className="library-info"><span className="eyebrow">{entry.date}</span><h3>{entry.title}</h3><p>{entry.description}</p><span className="library-go">{entry.action} →</span></div></a>
+        <a className="library-card" href={entry.href} style={{marginBottom:24}}><div className="library-photo"><img src={["https://img.youtube.com/vi/E4h0TbzRJHw/hqdefault.jpg","https://img.youtube.com/vi/eE8AhLTpzNU/hqdefault.jpg","https://img.youtube.com/vi/mi5PW8ZSpCs/hqdefault.jpg","https://img.youtube.com/vi/HjFP4sLrPRI/hqdefault.jpg","https://img.youtube.com/vi/vmPzSqo8N38/hqdefault.jpg"][index]} alt={entry.title + " sermon video thumbnail"} loading="lazy" /></div><div className="library-info"><span className="eyebrow">{entry.date}</span><h3>{entry.title}</h3><p>{entry.description}</p><span className="library-go">{entry.action} →</span></div></a>
       </div>)}
     </section>
   </div></>;
