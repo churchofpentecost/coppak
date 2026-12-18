@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://coppak.org/events" },
     { url: "https://coppak.org/media" },
     { url: "https://coppak.org/news" },
+    { url: "https://coppak.org/news/standing-strong-in-faith-persecution-training" },
     { url: "https://coppak.org/news/the-bride-who-stood-upon-the-ashes-of-her-wedding" },
     { url: "https://coppak.org/sermons" },
     { url: "https://coppak.org/sermons/interest-and-the-bible" },

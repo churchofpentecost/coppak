@@ -1,0 +1,20 @@
+/* Scope photo and report formatting to this news story only. */
+.persecution-training-story .persecution-report-body {max-width:960px;margin-inline:auto;}
+.persecution-report-body section {padding:32px 0;border-bottom:1px solid #e1ded7;}
+.persecution-report-body section h2 {margin:0 0 18px;line-height:1.25;}
+.persecution-report-body section h3 {margin:24px 0 14px;}
+.persecution-report-body ul {padding-left:26px;list-style:disc;}
+.persecution-report-body li {margin:6px 0;}
+.persecution-report-body .gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),300px));gap:24px;justify-content:center;align-items:start;margin:24px 0;}
+.persecution-report-body figure {margin:0 auto 18px;width:100%;max-width:300px;}
+.persecution-report-body figure a {display:block;}
+.persecution-report-body figure img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:scale-down;object-position:center;background:#f0ede6;border:1px solid #e3ddd3;border-radius:7px;}
+.persecution-report-body figcaption {font-size:14px;line-height:1.45;margin-top:9px;color:#555;min-height:2.9em;text-align:center;}
+.persecution-report-body .stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0;}
+.persecution-report-body .stats div {border:1px solid #e3ddd3;padding:15px;border-radius:8px;}
+.persecution-report-body .stats b {display:block;font-size:30px;line-height:1.2;}
+.persecution-report-body .stats span {display:block;font-size:14px;margin-top:6px;}
+.persecution-report-body dl {display:grid;grid-template-columns:minmax(110px,1fr) 2fr;border:1px solid #e3ddd3;margin:20px 0;border-radius:8px;}
+.persecution-report-body dt,.persecution-report-body dd {margin:0;padding:10px 14px;border-bottom:1px solid #e3ddd3;}
+.persecution-report-body dt:last-of-type,.persecution-report-body dd:last-of-type {border-bottom:0;}
+@media(max-width:550px){.persecution-report-body .stats {gap:6px}.persecution-report-body .stats div {padding:9px}.persecution-report-body .stats b {font-size:25px}.persecution-report-body dt,.persecution-report-body dd {padding:8px;font-size:14px;overflow-wrap:anywhere;}}

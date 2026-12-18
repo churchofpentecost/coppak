@@ -102,6 +102,18 @@ export default function NewsPage() {
 
         {posts.length ? (
           <div className="news-grid news-grid--reports">
+            <a className="news-card" href="/news/standing-strong-in-faith-persecution-training">
+              <div className="news-card__image">
+                <img src="/assets/images/news/persecution-training-november-2024/photo-000.jpg" alt="Theology of Persecution and Discipleship course group photograph" width={800} height={600} loading="lazy" style={{objectFit:"contain",background:"#f0ede6"}} />
+              </div>
+              <div className="news-card__body">
+                <p className="news-eyebrow">Ministry report · Pastoral training</p>
+                <time dateTime="2026-12-17">17 December 2026</time>
+                <h3>Standing Strong in Faith: Equipping and Strengthening Persecuted Christians in Pakistan</h3>
+                <p>In November 2024, 35 pastors received three days of biblical training on persecution and discipleship through a partnership with Voice of the Martyrs Canada.</p>
+                <span className="news-text-link">Read story <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
             <a className="news-card" href="/news/when-the-church-prays-hope-rises">
               <div className="news-card__image">
                 <img src="/assets/images/news/youth-pensa-august-2026/mission/mission-22.jpeg" alt="Young believers gathered in prayer in Lahore" width={1600} height={900} loading="lazy" />
