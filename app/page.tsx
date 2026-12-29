@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import LegacyScripts from "../components/LegacyScripts";
 import HomeHero from "../components/HomeHero";
-import ChristmasWelcome from "../components/ChristmasWelcome";
 import { HomeExplore, HomeLeadership } from "../components/HomePageRefresh";
 export const metadata: Metadata = {
   title: "COPPAK.ORG",
@@ -49,7 +48,6 @@ export default function Page() {
   return (
     <>
       <div>
-        <ChristmasWelcome />
         <HomeHero />
         <HomeExplore />
         <section className="about-one" data-astro-cid-j7pv25f6="">
